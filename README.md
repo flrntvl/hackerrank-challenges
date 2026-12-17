@@ -18,18 +18,19 @@ All solutions are written by hand, without AI assistance.
 
 ## Structure
 
-Solutions are grouped by domain, then by subdomain, following HackerRank's own practice tracks. For example:
+Solutions are grouped by language, then by domain and subdomain, following HackerRank's own practice tracks. For example:
 
 ```
-algorithms/
-├── warmup/
-│   ├── solve-me-first.php
+php/
+├── algorithms/
+│   ├── warmup/
+│   │   ├── solve-me-first.php
+│   │   └── ...
+│   ├── implementation/
+│   │   └── ...
 │   └── ...
-├── implementation/
-│   └── ...
-└── ...
-data-structures/
-└── ...
+└── data-structures/
+    └── ...
 ```
 
 - One file per challenge.
@@ -45,8 +46,8 @@ Files are named after the challenge's slug on HackerRank, the part of the URL af
 
 | Challenge | Domain / Subdomain | Difficulty | File |
 |---|---|---|---|
-| Solve Me First | Algorithms / Warmup | Easy | `algorithms/warmup/solve-me-first.php` |
-| Simple Array Sum | Algorithms / Warmup | Easy | `algorithms/warmup/simple-array-sum.php` |
+| Solve Me First | Algorithms / Warmup | Easy | `php/algorithms/warmup/solve-me-first.php` |
+| Simple Array Sum | Algorithms / Warmup | Easy | `php/algorithms/warmup/simple-array-sum.php` |
 
 ## Environment
 
@@ -56,13 +57,13 @@ Files are named after the challenge's slug on HackerRank, the part of the URL af
 
 Commits follow [Conventional Commits](https://www.conventionalcommits.org): `type(scope): description`, in the imperative mood, lowercase, with no trailing period.
 
-For solutions, the scope matches the folder path (`<domain>/<subdomain>`):
+For solutions, the scope matches the folder path (`<language>/<domain>/<subdomain>`):
 
 | Type | Use | Example |
 |---|---|---|
-| `feat` | New solution | `feat(algorithms/warmup): solve 'Solve Me First'` |
-| `refactor` | Improved solution | `refactor(algorithms/warmup): simplify 'Simple Array Sum'` |
-| `fix` | Corrected solution | `fix(algorithms/implementation): handle empty input in 'Grading Students'` |
+| `feat` | New solution | `feat(php/algorithms/warmup): solve 'Solve Me First'` |
+| `refactor` | Improved solution | `refactor(php/algorithms/warmup): simplify 'Simple Array Sum'` |
+| `fix` | Corrected solution | `fix(php/algorithms/implementation): handle empty input in 'Grading Students'` |
 | `docs` | README and documentation | `docs: update structure section` |
 | `chore` | Maintenance, config, license | `chore: add MIT license` |
 
